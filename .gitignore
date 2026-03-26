@@ -1,0 +1,26 @@
+# Секреты (ключи API) — никогда не коммитить
+.env
+
+# Виртуальное окружение Python
+.venv/
+venv/
+venv_py311/
+
+# Кеш и артефакты Python
+__pycache__/
+*.py[cod]
+.Python
+
+# IDE
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# Проект: векторное хранилище и кеш RAG (пересоздаются при индексации)
+**/chroma_db/
+**/chroma.sqlite3
+*.db
+# Артефакты Chroma при сбое пути (не коммитить)
+None/
